@@ -1,0 +1,37 @@
+# Core ML
+torch>=2.2.0
+torchvision
+torchaudio
+transformers>=4.50.0
+accelerate
+huggingface_hub
+bitsandbytes
+
+# Medical imaging
+pydicom
+nibabel
+numpy
+scipy
+Pillow
+
+# Audio
+sounddevice
+soundfile
+librosa
+scipy
+
+# Web UI
+streamlit>=1.35.0
+audio-recorder-streamlit
+plotly
+opencv-python-headless
+
+# Document OCR
+pdfplumber
+pytesseract
+
+# Utilities
+python-dotenv
+requests
+tqdm
+pandas
