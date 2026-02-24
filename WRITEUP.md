@@ -45,5 +45,5 @@ Stack: Streamlit, PyTorch + Transformers, SimpleITK, pdfplumber + pytesseract, p
 
 **Links:**
 - Video: https://www.youtube.com/watch?v=JHrPuwBjrmM
-- Code: https://github.com/ahmedouves/contextrad
+- Code: https://github.com/ahmedirad/contextrad
 - Live demo: https://contextrad.irad.app
